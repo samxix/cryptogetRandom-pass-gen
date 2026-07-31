@@ -12,7 +12,7 @@ A modern, secure, and fully customizable password generator built with **vanilla
 
 ## 🚀 Live Demo
 
-👉 [Click here to try it live](#) _(replace with your GitHub Pages link)_
+👉 [Click here to try it live]([#](https://samxix.github.io/cryptogetRandom-pass-gen/)) _
 
 ## ✨ Features
 
